@@ -22,11 +22,14 @@ A hands-on Python lab to learn how to design and build production-ready APIs.
 
 ## Quick Start
 
+Prerequisite: Python 3.13+
+
 1. Create a virtual environment:
 
    ```bash
-   python3 -m venv .venv
+   python3.13 -m venv .venv
    source .venv/bin/activate
+   python --version
    ```
 
 2. Install dependencies:
@@ -44,8 +47,10 @@ A hands-on Python lab to learn how to design and build production-ready APIs.
 4. Run the API:
 
    ```bash
-   uvicorn app.main:app --reload --port 8000
+   python -m uvicorn app.main:app --reload --port 8000
    ```
+
+Using `python -m uvicorn` ensures the server always runs with your currently active interpreter (the virtual environment), not an older global Python install.
 
 5. Open docs:
 

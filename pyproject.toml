@@ -1,0 +1,15 @@
+[project]
+name = "production-ready-api-learning-lab"
+version = "1.0.0"
+description = "A hands-on Python lab to learn how to design and build production-ready APIs."
+requires-python = ">=3.13"
+readme = "README.md"
+
+dependencies = [
+  "fastapi==0.116.1",
+  "uvicorn[standard]==0.35.0"
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
