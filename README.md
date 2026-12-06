@@ -61,6 +61,8 @@ Using `python -m uvicorn` ensures the server always runs with your currently act
 
 `POST /items` is protected with a Bearer token.
 
+Disclaimer: This lab uses a static Bearer token only for exercise purposes. In production, use a robust authentication and authorization approach such as OAuth2/OIDC with short-lived tokens, key rotation, proper secret management, and role-based access control.
+
 Example request:
 
 ```bash
