@@ -16,12 +16,14 @@ def health_check() -> dict[str, str]:
     return {"status": "ok"}
 
 
-@app.get("/items", response_model=list[Item])
+@app.get("/items", response_model=list[Item],
+         dependencies=[Depends(require_bearer_token)],)
 def get_items() -> list[Item]:
     return list_items()
 
 
-@app.get("/items/{item_id}", response_model=Item)
+@app.get("/items/{item_id}", response_model=Item,
+         dependencies=[Depends(require_bearer_token)],)
 def get_item_by_id(item_id: int) -> Item:
     item = get_item(item_id)
     if item is None:
