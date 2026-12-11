@@ -61,7 +61,6 @@ This runs the same steps as the manual setup below.
 Using `python -m uvicorn` ensures the server always runs with your currently active interpreter (the virtual environment), not an older global Python install.
 
 5. Open docs:
-
    - Swagger UI: http://localhost:8000/docs
    - ReDoc: http://localhost:8000/redoc
 
