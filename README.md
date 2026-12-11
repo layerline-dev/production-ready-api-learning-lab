@@ -22,22 +22,22 @@ A hands-on Python lab to learn how to design and build production-ready APIs.
 
 ## Quick Start
 
-Prerequisite: Python 3.13+
+Prerequisite: Python 3.10+ (Python 3.13 recommended)
 
-Recommended (one command):
+Fastest way (one command):
 
 ```bash
-./scripts/dev.sh
+./run.sh
 ```
 
-This command enforces Python 3.13+, creates or recreates `.venv` if needed, installs dependencies with the correct interpreter, creates `.env` from `.env.example` when missing, and starts the API.
+This command checks Python version, creates or recreates `.venv` when needed, installs dependencies using the same interpreter, creates `.env` from `.env.example` when missing, and starts the API.
 
 Manual setup:
 
 1. Create a virtual environment:
 
    ```bash
-   python3.13 -m venv .venv
+   python3 -m venv .venv
    source .venv/bin/activate
    python --version
    ```
@@ -68,7 +68,7 @@ If you see dependency errors mentioning unsupported Python versions (for example
 ```bash
 deactivate 2>/dev/null || true
 rm -rf .venv
-python3.13 -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
@@ -83,6 +83,7 @@ Optional Make targets:
 
 ```bash
 make dev      # full bootstrap + run
+make setup    # bootstrap only
 make run      # run only (expects .venv ready)
 make clean    # remove .venv
 ```

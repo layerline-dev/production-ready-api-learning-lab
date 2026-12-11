@@ -2,7 +2,7 @@
 name = "production-ready-api-learning-lab"
 version = "1.0.0"
 description = "A hands-on Python lab to learn how to design and build production-ready APIs."
-requires-python = ">=3.13"
+requires-python = ">=3.10"
 readme = "README.md"
 
 dependencies = [
