@@ -35,7 +35,8 @@ Prerequisite: Python 3.13+
 2. Install dependencies:
 
    ```bash
-   pip install -r requirements.txt
+   python -m pip install --upgrade pip
+   python -m pip install -r requirements.txt
    ```
 
 3. Configure environment variables:
@@ -51,6 +52,17 @@ Prerequisite: Python 3.13+
    ```
 
 Using `python -m uvicorn` ensures the server always runs with your currently active interpreter (the virtual environment), not an older global Python install.
+
+If you see dependency errors mentioning unsupported Python versions (for example, pip trying to resolve packages for Python 3.8), recreate the virtual environment with Python 3.13:
+
+```bash
+deactivate 2>/dev/null || true
+rm -rf .venv
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
 
 5. Open docs:
 
