@@ -24,6 +24,16 @@ A hands-on Python lab to learn how to design and build production-ready APIs.
 
 Prerequisite: Python 3.13+
 
+Recommended (one command):
+
+```bash
+./scripts/dev.sh
+```
+
+This command enforces Python 3.13+, creates or recreates `.venv` if needed, installs dependencies with the correct interpreter, creates `.env` from `.env.example` when missing, and starts the API.
+
+Manual setup:
+
 1. Create a virtual environment:
 
    ```bash
@@ -68,6 +78,14 @@ python -m pip install -r requirements.txt
 
    - Swagger UI: http://localhost:8000/docs
    - ReDoc: http://localhost:8000/redoc
+
+Optional Make targets:
+
+```bash
+make dev      # full bootstrap + run
+make run      # run only (expects .venv ready)
+make clean    # remove .venv
+```
 
 ## API Authentication Example
 
