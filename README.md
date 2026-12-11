@@ -22,24 +22,13 @@ A hands-on Python lab to learn how to design and build production-ready APIs.
 
 ## Quick Start
 
-Prerequisite: Python 3.10+ (Python 3.13 recommended)
-
-Fastest way (one command):
-
-```bash
-./run.sh
-```
-
-This command checks Python version, creates or recreates `.venv` when needed, installs dependencies using the same interpreter, creates `.env` from `.env.example` when missing, and starts the API.
-
-Manual setup:
+Prerequisite: Python 3.10+
 
 1. Create a virtual environment:
 
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
-   python --version
    ```
 
 2. Install dependencies:
@@ -63,30 +52,10 @@ Manual setup:
 
 Using `python -m uvicorn` ensures the server always runs with your currently active interpreter (the virtual environment), not an older global Python install.
 
-If you see dependency errors mentioning unsupported Python versions (for example, pip trying to resolve packages for Python 3.8), recreate the virtual environment with Python 3.13:
-
-```bash
-deactivate 2>/dev/null || true
-rm -rf .venv
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
 5. Open docs:
 
    - Swagger UI: http://localhost:8000/docs
    - ReDoc: http://localhost:8000/redoc
-
-Optional Make targets:
-
-```bash
-make dev      # full bootstrap + run
-make setup    # bootstrap only
-make run      # run only (expects .venv ready)
-make clean    # remove .venv
-```
 
 ## API Authentication Example
 
