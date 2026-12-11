@@ -24,6 +24,14 @@ A hands-on Python lab to learn how to design and build production-ready APIs.
 
 Prerequisite: Python 3.10+
 
+One command option:
+
+```bash
+./start.sh
+```
+
+This runs the same steps as the manual setup below.
+
 1. Create a virtual environment:
 
    ```bash
